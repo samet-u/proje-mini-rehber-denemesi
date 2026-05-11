@@ -1,0 +1,12 @@
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\bin\Debug\mini rehber 1.exe.config
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\bin\Debug\mini rehber 1.exe
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\bin\Debug\mini rehber 1.pdb
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini rehber 1.csproj.AssemblyReference.cache
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini_rehber_1.Form1.resources
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini_rehber_1.Form2.resources
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini_rehber_1.Form3.resources
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini_rehber_1.Properties.Resources.resources
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini rehber 1.csproj.GenerateResource.cache
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini rehber 1.csproj.CoreCompileInputs.cache
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini rehber 1.exe
+C:\Users\muhte\OneDrive\Desktop\görsel programlama\mini rehber\mini rehber 1\mini rehber 1\obj\Debug\mini rehber 1.pdb
